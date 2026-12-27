@@ -6,6 +6,10 @@ This standalone Streamlit project compares **top 5% and top 15% outreach** on th
 
 ![Populated Customer Churn Forecaster dashboard](assets/screenshots/dashboard.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 ## Guided experiment
 
 1. Open the app directly to the populated dashboard.
